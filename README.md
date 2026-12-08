@@ -16,4 +16,4 @@ The program writes one sentence (198 characters) to `/output/entry.txt`.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=xutep&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=ws5xj46w&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
